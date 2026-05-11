@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script type="text/javascript">
+    (function(){
+      emailjs.init({
+        publicKey: "kBYyvkURfpLaEUdrb",
+      });
+    })();
+  </script>
+</head>
+<body>
+  <script>
+    emailjs.send("service_o29mdjd", "template_76fda8i", {
+      to_name: "Test",
+      to_email: "balajisakthivel880@gmail.com",
+      name: "Test User",
+      email: "balajisakthivel880@gmail.com",
+      subject: "Test email",
+      message: "Test message",
+      staff_id: "123",
+      password: "pwd",
+      login_url: "http://localhost:3000",
+      reply_to: "balajisakthivel880@gmail.com",
+      admin_cc: "balajisakthivel880@gmail.com"
+    }).then(function(response) {
+       console.log('SUCCESS!', response.status, response.text);
+       document.body.innerHTML += '<h1>SUCCESS!</h1>';
+    }, function(error) {
+       console.log('FAILED...', error);
+       document.body.innerHTML += '<h1>FAILED! ' + JSON.stringify(error) + '</h1>';
+    });
+  </script>
+</body>
+</html>

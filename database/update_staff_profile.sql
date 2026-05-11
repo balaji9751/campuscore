@@ -1,0 +1,5 @@
+-- Update staff table with missing fields
+ALTER TABLE staff ADD COLUMN IF NOT EXISTS qualification TEXT;
+ALTER TABLE staff ADD COLUMN IF NOT EXISTS gender TEXT;
+ALTER TABLE staff ADD COLUMN IF NOT EXISTS dob DATE;
+ALTER TABLE staff ADD COLUMN IF NOT EXISTS address TEXT;
